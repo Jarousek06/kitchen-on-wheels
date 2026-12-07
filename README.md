@@ -1,6 +1,8 @@
-# Kitchen On Wheels — web
+# Stano Bistro — web
 
-Statický web pro street food burgery **Kitchen On Wheels** (Roudnice nad Labem).
+Statický web pro **Stano Bistro & Coffee** (Litoměřická 272, Hoštka). Struktura převzata z webu Kitchen On Wheels, značka, texty, menu a fotky jsou ze stano-bistro.cz.
+
+Zatím zůstávají původní nálepky (peel SVG v `assets/img/*_sticker.svg` a textové nálepky v hero/příběhu), změní se později. Sekce Recenze je skrytá, dokud nebudou skutečné recenze Stano Bistra.
 Žádný build, čisté HTML + CSS + JS.
 
 ## Struktura

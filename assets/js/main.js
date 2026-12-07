@@ -74,7 +74,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-  const titlePhrases = ['Grilujeme...', 'Pečeme bulku...', 'Přidáváme cheddar...', 'Kitchen On Wheels'];
+  const titlePhrases = ['Grilujeme...', 'Pečeme bulku...', 'Přidáváme cheddar...', 'Stano Bistro'];
   let titleIndex = 0;
   setInterval(() => {
     titleIndex = (titleIndex + 1) % titlePhrases.length;
@@ -135,7 +135,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // into the section above it. So the exact same ranges/formulas are kept,
     // but scoped as a percentage of a dedicated stage size instead of the
     // page viewport. At these sizes the apex still reaches up into the
-    // giant "Kitchen On Wheels" wordmark — that's fine and intentional: the
+    // giant "Stano Bistro" wordmark — that's fine and intentional: the
     // wordmark is z-index:2 vs. this layer's z-index:1, so a rising
     // ingredient dips *behind* the letters (peeking through the gaps)
     // instead of covering them, and never escapes the footer itself.
